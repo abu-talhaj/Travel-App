@@ -44,12 +44,15 @@ class _TravelDetailsScreenState extends State<TravelDetailsScreen> {
                 ],
               ),
             ),
-            Text(
-              "Ubud",
-              style: TextStyle(
-                fontSize: 18.sp,
-                fontWeight: FontWeight.bold,
-                color: Colors.white,
+            Padding(
+              padding: const EdgeInsets.all(8.0),
+              child: Text(
+                "Ubud",
+                style: TextStyle(
+                  fontSize: 18.sp,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.white,
+                ),
               ),
             ),
             Container(
@@ -110,12 +113,15 @@ class _TravelDetailsScreenState extends State<TravelDetailsScreen> {
                 ],
               ),
             ),
-            Text(
-              "Highlighting",
-              style: TextStyle(
-                fontSize: 18.sp,
-                fontWeight: FontWeight.bold,
-                color: Colors.white,
+            Padding(
+              padding: const EdgeInsets.all(8.0),
+              child: Text(
+                "Highlighting",
+                style: TextStyle(
+                  fontSize: 18.sp,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.white,
+                ),
               ),
             ),
             SizedBox(height: 20.h),

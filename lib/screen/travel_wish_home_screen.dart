@@ -32,7 +32,7 @@ class _TravelWishHomeScreenState extends State<TravelWishHomeScreen> {
       backgroundColor: AllColors.bodyColor,
       appBar: AppBar(
         backgroundColor: AllColors.bodyColor,
-        leading: Icon(Icons.tune),
+        leading: Icon(Icons.tune, color: Colors.white),
         title: Text(
           "TravelWish",
           style: TextStyle(
@@ -42,7 +42,10 @@ class _TravelWishHomeScreenState extends State<TravelWishHomeScreen> {
           ),
         ),
         centerTitle: true,
-        actions: [Icon(Icons.search, color: Colors.white)],
+        actions: [
+          Icon(Icons.search, color: Colors.white),
+          SizedBox(width: 8.w),
+        ],
       ),
       body: Padding(
         padding: EdgeInsets.all(15),

@@ -82,7 +82,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 ),
               ),
               SizedBox(height: 4.h),
-
               TextField(
                 style: TextStyle(color: Colors.white),
                 controller: emailClt,
@@ -149,7 +148,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
               Row(
                 children: [
                   Icon(Icons.check_box_outline_blank, color: Colors.white),
-
                   SizedBox(width: 10.w),
                   Text(
                     "I agree to the Terms & Conditions",
